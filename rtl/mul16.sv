@@ -15,8 +15,8 @@ module mul16 #(
     input  wire            req_valid,
     output reg             req_ready,
     input  wire  [W:0]     a,
-    input  wire  [W-1:0]   b
-    // phia ket qua
+    input  wire  [W-1:0]   b,
+    // phia ket qua,
     output reg             resp_valid,
     input  wire            resp_ready,
     output reg   [W-1:0]   prod
