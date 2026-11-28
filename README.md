@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – Huynh Thi Thao Nguyen, 77482403192
+# Bộ nhân mul16 – Huynh Thi Thao Nguyen, 77482403192 - repo bo nhan
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
