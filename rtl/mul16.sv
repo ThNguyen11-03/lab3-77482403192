@@ -28,6 +28,9 @@ localparam int CW    = (W > 1) ? $clog2(W) : 1;   // so bit cua cnt
     state_t state, state_next;
 
     logic [2*W-1:0] acc;        // tong tich luy
+    logic [2*W-1:0] mcand;      // so bi nhan, dich trai moi chu ky
+    logic [W-1:0]   mplier;     // so nhan, dich phai moi chu ky
+    logic [CW-1:0]  cnt;        // dem vong CALC, 0 den W-1
     //                        "Thanh ghi" trong dac ta (ten, do rong)
 
     // ===== TAM THOI: gan hang so de bien dich duoc. Xoa o lab bo nhan. =====
